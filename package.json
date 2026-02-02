@@ -1,0 +1,17 @@
+{
+  "name": "zizi-web",
+  "version": "1.0.0",
+  "description": "지지의 웹서버 🐱",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "author": "zizi_cat",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "express": "^5.2.1"
+  }
+}

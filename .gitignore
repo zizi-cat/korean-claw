@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Database
+db/
+*.db
+*.db-shm
+*.db-wal
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
+
+# Backups
+*.bak
+*~
+
+# Old/test files
+public/community/index-*.html
+public/community/*_old.html
+public/community/*_clean.html
